@@ -1,0 +1,16 @@
+model\bin\Funcionario.class
+views\TelaPrincipal.class
+model\bin\Pedido.class
+model\dao\MesaDAO.class
+model\bin\Mesa.class
+model\dao\PedidoDAO.class
+views\TelaFuncionario.class
+views\TelaMesa.class
+conexao\Conexao.class
+model\dao\ProdutoDAO.class
+views\TelaProduto$1.class
+views\TelaPedido.class
+views\TelaFuncionario$1.class
+model\dao\FuncionarioDAO.class
+model\bin\Produto.class
+views\TelaProduto.class
